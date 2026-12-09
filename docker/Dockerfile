@@ -1,4 +1,4 @@
-FROM alpine:3.23.4
+FROM alpine:3.25.0
 
 ENV LANG=zh_CN.UTF-8 \
     TZ=Asia/Shanghai \
