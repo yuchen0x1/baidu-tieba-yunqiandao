@@ -2,17 +2,37 @@ version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    open-pull-requests-limit: 3
+    groups:
+      all-github-actions:
+        patterns:
+          - "*"
     schedule:
       interval: weekly
   - package-ecosystem: composer
     directory: /
+    open-pull-requests-limit: 3
+    groups:
+      all-composer:
+        patterns:
+          - "*"
     schedule:
       interval: weekly
   - package-ecosystem: docker
     directory: /docker
+    open-pull-requests-limit: 3
+    groups:
+      all-docker:
+        patterns:
+          - "*"
     schedule:
       interval: weekly
   - package-ecosystem: docker-compose
     directory: /docker
+    open-pull-requests-limit: 3
+    groups:
+      all-docker-compose:
+        patterns:
+          - "*"
     schedule:
       interval: weekly
