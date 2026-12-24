@@ -31,9 +31,9 @@
 
 <!-- github-release:start -->
 
-**[v7.8.3](https://github.com/yuchen0x1/baidu-tieba-yunqiandao/releases/tag/v7.8.3)** · 2026-11-20
+**[v7.9.0](https://github.com/yuchen0x1/baidu-tieba-yunqiandao/releases/tag/v7.9.0)** · 2026-11-23
 
-升级前会保存数据库备份，备份失败时停止迁移。Docker Compose 使用卷保留站点配置、安装锁和 data 目录。正式 Web 部署包附 GitHub Release 证明，可独立核验来源。v7.9.0 已发布 Webhook 事件中心与调度中断台账收敛。
+本版本把已有 Webhook 能力补齐为可实际运维的事件中心，并修复调度台账、监控时间戳和用户设置参数绑定问题。
 
 [全部发行记录](https://github.com/yuchen0x1/baidu-tieba-yunqiandao/releases)
 

@@ -7,7 +7,7 @@
 
 - 研究清单：15 个开源项目，见 [`COMPETITOR_ANALYSIS.md`](COMPETITOR_ANALYSIS.md)。
 - 5 个项目已有完整仓库元数据基线；另外 10 个项目完成官方仓库关键源码入口核查。
-- GitHub REST 公共 API 在补充最新 Release/Issue/PR 元数据时返回 403 rate limit，因此没有把未重新核验的时间写成事实。原始研究 JSON：[`docs/reports/evolution-2026-11-16-research.json`](docs/reports/evolution-2026-11-16-research.json)。
+- GitHub REST 公共 API 在补充最新 Release/Issue/PR 元数据时返回 403 rate limit，因此没有把未重新核验的时间写成事实。原始研究 JSON：[`docs/reports/evolution-2026-11-16-research.jsonon`](docs/reports/evolution-2026-11-16-research.jsonon)。
 - 最值得借鉴的实现方向：任务租约所有者、失败退避和运行记录、健康探针、通知状态分层、插件/工作流能力边界。
 - 本项目的独特优势：百度贴吧协议适配、多账号/分组、BDUSS 健康处置、签到成长统计、Web 部署包和低依赖自托管。
 - 主要短板：长任务自动续租和外部副作用幂等、大库流式备份、可信反向代理配置、真实升级/回滚 E2E、插件历史代码清理。
@@ -31,7 +31,7 @@
 - `setup/migrations/007600_cron_lease_owner.php`：为 `cron` 表增加 `running_owner` 的幂等迁移。
 - `tests/ApiRateLimitTest.php`：限流并发路径、达到上限和存储失败测试。
 - `PROJECT_AUDIT.md`、`COMPETITOR_ANALYSIS.md`、`UPGRADE_ROADMAP.md`、`UPGRADE_REPORT.md`。
-- `docs/reports/evolution-2026-11-16-research.json`：研究方法与项目清单记录。
+- `docs/reports/evolution-2026-11-16-research.jsonon`：研究方法与项目清单记录。
 
 ### 修改
 
